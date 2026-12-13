@@ -1,0 +1,9 @@
+ftp-server
+ftp-server.exe
+*.o
+*.out
+*.dSYM/
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
